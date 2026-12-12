@@ -11,3 +11,31 @@
 @media (max-width:1120px) { .topbar-inner { padding: 0 18px; gap: 17px; }.main-nav { gap: 15px; }.search-box { min-width: 210px; }.page-content { width: min(calc(100% - 28px),980px); grid-template-columns: 210px minmax(0,1fr); }.bet-slip { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1.2fr; gap: 12px 20px; }.slip-title { grid-column: 1 / -1; }.slip-tabs { grid-column: 1; }.slip-selections, .empty-slip { grid-column: 1; grid-row: span 5; }.stake-box, .quick-stakes, .slip-summary, .place-bet, .slip-footnote, .open-bets, .deposit-side-button { grid-column: 2; }.slip-selections { max-height: 180px; }.open-bets { margin-top: 0; } }
 @media (max-width:760px) { .topbar { height: 70px; }.topbar-inner { padding: 0 14px; }.main-nav, .search-box, .balance, .language-switch { display: none; }.header-actions { margin-left: auto; }.login-button { padding: 0 10px; }.register-button { padding: 0 11px; }.mobile-menu { display: grid; color: #d9bf55; }.page-content { width: calc(100% - 20px); margin-top: 12px; grid-template-columns: 1fr; gap: 12px; }.left-sidebar { order: 2; }.main-column { order: 1; }.bet-slip { order: 3; display: block; }.sidebar-card { display: none; }.sidebar-promo { margin-top: 0; }.hero-banner { height: 125px; padding: 17px 16px; align-items: flex-start; }.hero-copy h1 { max-width: 215px; font-size: 17px; line-height: 22px; }.hero-copy p { font-size: 10px; }.hero-ball { right: 29px; top: 14px; width: 55px; height: 55px; }.hero-button { position: absolute; bottom: 13px; left: 16px; padding: 8px 11px; }.filter-row { margin: 14px 0; }.board-heading h2 { font-size: 15px; }.sort-button { font-size: 10px; }.market-board { min-width: 850px; }.footer { width: calc(100% - 20px); display: grid; gap: 8px; }.bet-slip { padding: 14px 12px; }.slip-selections { max-height: 220px; }.casino-grid { grid-template-columns: 1fr; }.modal-header, .account-form, .market-modal-grid, .deposit-content { padding-left: 17px; padding-right: 17px; }.modal-tip { margin-left: 17px; margin-right: 17px; } }
 @media (max-width:460px) { .brand-name { font-size: 16px; }.header-actions { gap: 5px; }.login-button, .register-button { height: 34px; font-size: 10px; }.hero-banner::before { opacity: .2; }.hero-ball { opacity: .7; right: 20px; }.market-head, .match-row { grid-template-columns: 190px 98px 175px 116px 116px 64px; }.toast { right: 12px; left: 12px; bottom: 12px; justify-content: center; } }
+
+.board-actions { display: flex; align-items: center; gap: 8px; }
+.add-match-button { border-color: #826b2c; color: #ebd06b; }
+.add-match-button:hover, .sort-button:hover { border-color: #f1cd4c; }
+.league-link.selected { color: #e9cf66; }
+.match-time.is-live { color: #f1f0eb; }
+.live-minute { display: flex; align-items: center; color: #e86a5f; font-weight: 700; }
+.live-score { color: #f4d35b; font-size: 13px; letter-spacing: .5px; }
+.add-match-modal { max-height: calc(100vh - 40px); overflow-y: auto; }
+.form-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.form-trio { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; }
+.account-form select { height: 42px; border: 1px solid #3b414b; border-radius: 7px; padding: 0 10px; background: #12151b; color: #f3f0e8; }
+.account-form input[type="datetime-local"] { color-scheme: dark; }
+.odds-fieldset { margin: 0; padding: 12px; border: 1px solid #36383d; border-radius: 8px; }
+.odds-fieldset legend { padding: 0 6px; color: #a9adb3; font-size: 11px; }
+.odds-inputs { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); gap: 7px; }
+.odds-inputs label { text-align: center; font-size: 10px; }
+.odds-inputs input { height: 36px; padding: 0 4px; text-align: center; color: #ebd06b; font-weight: 700; border-color: #826b2c; }
+.form-error { display: flex; align-items: center; gap: 6px; margin: 0; padding: 9px 11px; border-radius: 7px; color: #f0a29a; background: rgba(222,77,66,.1); font-size: 11px; }
+.deposit-content .form-error { margin-top: 12px; }
+.payment-grid .selected-method { border-color: #b39131; background: #23241c; }
+.payment-grid .selected-method > svg:last-child { color: #efd15d; }
+.amount-options button.active { color: #17150c; border-color: #f2cd4c; background: linear-gradient(180deg,#f8dc70,#c7991d); }
+.deposit-input { padding: 15px 0 0; }
+.stars-estimate { display: flex; align-items: center; gap: 6px; margin: 12px 0 0; color: #e4c451; font-size: 12px; font-weight: 600; }
+.deposit-content .modal-submit { width: 100%; margin-top: 15px; }
+@media (max-width:460px) { .form-pair, .form-trio { grid-template-columns: 1fr; } .odds-inputs { grid-template-columns: repeat(4,minmax(0,1fr)); } .board-actions { flex-wrap: wrap; justify-content: flex-end; } }
+.odds-inputs label, .odds-inputs input { min-width: 0; width: 100%; box-sizing: border-box; }
